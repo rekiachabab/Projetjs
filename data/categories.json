@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "name": "Literature",
+    "description": "Literary fiction"
+  },
+  {
+    "id": 2,
+    "name": "Fantasy",
+    "description": "Magic and supernatural elements"
+  },
+  {
+    "id": 3,
+    "name": "Classic",
+    "description": "Works of recognized aesthetic value"
+  }
+]

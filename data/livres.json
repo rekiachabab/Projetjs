@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "title": "Le Petit Prince",
+    "author": "Antoine de Saint-Exupéry",
+    "category": "Literature",
+    "isbn": "978-3-16-148410-0",
+    "stock": "5",
+    "image": "/uploads/1768506637383-pp prince.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Harry Potter à l'école des sorciers",
+    "author": "J.K. Rowling",
+    "category": "Fantasy",
+    "isbn": "978-2-07-054127-9",
+    "stock": "10",
+    "image": "/uploads/1768506649028-haryy.jpg"
+  }
+]

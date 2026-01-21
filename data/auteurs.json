@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "name": "Antoine de Saint-Exupéry",
+    "biography": "French writer, poet, aristocrat, journalist and pioneering aviator."
+  },
+  {
+    "id": 2,
+    "name": "J.K. Rowling",
+    "biography": "British author, philanthropist, film producer, television producer, and screenwriter."
+  },
+  {
+    "id": 3,
+    "name": "Victor Hugo",
+    "biography": "French poet, novelist, and dramatist of the Romantic movement."
+  }
+]

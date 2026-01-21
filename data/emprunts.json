@@ -1,0 +1,18 @@
+[
+    {
+        "id": 1,
+        "bookId": 1,
+        "memberId": 1,
+        "loanDate": "2024-01-10",
+        "returnDate": "2024-01-24",
+        "status": "Active"
+    },
+    {
+        "id": 2,
+        "bookId": 2,
+        "memberId": 2,
+        "loanDate": "2023-12-05",
+        "returnDate": "2023-12-19",
+        "status": "Returned"
+    }
+]
